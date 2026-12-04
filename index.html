@@ -116,6 +116,9 @@ section{padding-block:clamp(52px,9vw,104px);border-bottom:1px solid var(--line)}
 .rg{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
 .rg figure{margin:0;position:relative;overflow:hidden;background:var(--bg2);border:1px solid var(--line);grid-column:span 2;aspect-ratio:16/10}
 .rg figure.w{grid-column:span 3}
+.rg video{cursor:pointer;width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.rg .pb{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;background:rgba(10,11,14,.7);border:1px solid var(--red);display:grid;place-items:center;font-size:12px;color:#fff;pointer-events:none;transition:opacity .3s}
+.rg figure.pl .pb{opacity:0}
 .rg img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.9) contrast(1.05);transition:transform .6s}
 .rg figure:hover img{transform:scale(1.05)}
 .rg figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(0deg,rgba(10,11,14,.95),transparent);font-size:12.5px;line-height:1.4;color:var(--fg)}
@@ -214,11 +217,11 @@ footer{padding-block:clamp(52px,9vw,96px);background:linear-gradient(180deg,var(
   <div class="wrap">
     <div class="sh rv"><span class="kicker">Референсы</span><h2>Как это выглядит и как это снято</h2><p class="muted" style="margin:12px 0 0;max-width:64ch">Кадры из фильмов-ориентиров по свету, фактуре и работе с животными. Это настроение, а не кастинг и не локации.</p></div>
     <div class="rg rv">
-      <figure class="w"><img src="img/ref-arena.jpg" alt="Подпольный бой собак, рваный крупный план" loading="lazy"><figcaption><b>«Сука, любовь»</b>Бой: крупно, из-за спин, руки хозяев в кадре, нет общего плана</figcaption></figure>
-      <figure class="w"><img src="img/ref-steppe-fight.jpg" alt="Схватка собак в пыльной степи на закате" loading="lazy"><figcaption><b>«Изгоняющий дьявола»</b>Схватка в пустоши: дальний план, пыль, тёплый контровой свет</figcaption></figure>
-      <figure><img src="img/ref-dusk.jpg" alt="Закатное небо над степными холмами" loading="lazy"><figcaption><b>«Искатель воды»</b>Степь на закате: тяжёлые тучи, медный свет — аул</figcaption></figure>
-      <figure><img src="img/ref-fighter.jpg" alt="Боец, крик, жёсткий контровой свет" loading="lazy"><figcaption><b>«ABC смерти»</b>Арена как портрет: крупный план, пот, световая вспышка</figcaption></figure>
-      <figure><img src="img/ref-dog.jpg" alt="Пёс на земле в траве" loading="lazy"><figcaption><b>«Святая гора»</b>Тело зверя на земле: зерно, живая фактура, без глянца</figcaption></figure>
+      <figure class="w"><video poster="img/ref-arena.jpg" muted loop playsinline preload="metadata" aria-label="Подпольный бой собак, рваный крупный план"><source src="vid/ref-arena.webm" type="video/webm"><source src="vid/ref-arena.mp4" type="video/mp4"></video><span class="pb" aria-hidden="true">▶</span><figcaption><b>«Сука, любовь»</b>Бой: крупно, из-за спин, руки хозяев в кадре, нет общего плана</figcaption></figure>
+      <figure class="w"><video poster="img/ref-steppe-fight.jpg" muted loop playsinline preload="metadata" aria-label="Схватка собак в пыльной степи на закате"><source src="vid/ref-steppe-fight.webm" type="video/webm"><source src="vid/ref-steppe-fight.mp4" type="video/mp4"></video><span class="pb" aria-hidden="true">▶</span><figcaption><b>«Изгоняющий дьявола»</b>Схватка в пустоши: дальний план, пыль, тёплый контровой свет</figcaption></figure>
+      <figure><video poster="img/ref-dusk.jpg" muted loop playsinline preload="metadata" aria-label="Закатное небо над степными холмами"><source src="vid/ref-dusk.webm" type="video/webm"><source src="vid/ref-dusk.mp4" type="video/mp4"></video><span class="pb" aria-hidden="true">▶</span><figcaption><b>«Искатель воды»</b>Степь на закате: тяжёлые тучи, медный свет — аул</figcaption></figure>
+      <figure><video poster="img/ref-fighter.jpg" muted loop playsinline preload="metadata" aria-label="Боец, крик, жёсткий контровой свет"><source src="vid/ref-fighter.webm" type="video/webm"><source src="vid/ref-fighter.mp4" type="video/mp4"></video><span class="pb" aria-hidden="true">▶</span><figcaption><b>«ABC смерти»</b>Арена как портрет: крупный план, пот, световая вспышка</figcaption></figure>
+      <figure><video poster="img/ref-dog.jpg" muted loop playsinline preload="metadata" aria-label="Пёс на земле в траве"><source src="vid/ref-dog.webm" type="video/webm"><source src="vid/ref-dog.mp4" type="video/mp4"></video><span class="pb" aria-hidden="true">▶</span><figcaption><b>«Святая гора»</b>Тело зверя на земле: зерно, живая фактура, без глянца</figcaption></figure>
     </div>
     <div class="pal rv" aria-hidden="true"><i style="background:#0A0B0E"></i><i style="background:#2B1B14"></i><i style="background:#6B3A22"></i><i style="background:#B8672B"></i><i style="background:#8C8F86"></i><i style="background:#D91E1E"></i></div>
     <p class="palcap">Палитра: чёрный, выжженная степь, медь заката, холодный бетон, красный как цвет крови и ставок.</p>
@@ -331,6 +334,11 @@ show(0,false);
 /* PDF-заглушка: заменить href на ссылку на файл */
 const pdf=$('#pdf');
 pdf.addEventListener('click',e=>{if(pdf.getAttribute('href')==='#'){e.preventDefault();$('#note').textContent='PDF-версия будет добавлена сюда позже.';}});
+/* видео-референсы: играют в зоне видимости, клик — пауза/play */
+(function(){const vs=[...document.querySelectorAll('.rg video')];if(!vs.length)return;
+const mark=v=>v.parentElement.classList.toggle('pl',!v.paused);
+vs.forEach(v=>{v.addEventListener('play',()=>mark(v));v.addEventListener('pause',()=>mark(v));
+v.addEventListener('click',()=>{if(v.paused){v._man=0;v.play().catch(()=>{});}else{v._man=1;v.pause();}});});
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v._man)v.play().catch(()=>{});}else v.pause();}),{threshold:.5});vs.forEach(v=>io.observe(v));}})();
 </script>
-
 </html>

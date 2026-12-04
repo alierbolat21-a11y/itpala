@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>html{color-scheme:dark;background:#0A0B0E}body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
-<title>ИТПАЛА · Питч сериала</title>
+<title>ИТБАЛА · Питч сериала</title>
 <meta name="description" content="Криминальная психодрама, 8 серий × 20–30 мин. Питч для продюсеров.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
@@ -111,6 +111,25 @@ section{padding-block:clamp(52px,9vw,104px);border-bottom:1px solid var(--line)}
 .step button:disabled{opacity:.3;cursor:default}
 
 /* FOOTER */
+
+/* refs */
+.rg{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.rg figure{margin:0;position:relative;overflow:hidden;background:var(--bg2);border:1px solid var(--line);grid-column:span 2;aspect-ratio:16/10}
+.rg figure.w{grid-column:span 3}
+.rg img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.9) contrast(1.05);transition:transform .6s}
+.rg figure:hover img{transform:scale(1.05)}
+.rg figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(0deg,rgba(10,11,14,.95),transparent);font-size:12.5px;line-height:1.4;color:var(--fg)}
+.rg figcaption b{display:block;font-family:var(--head);letter-spacing:.14em;text-transform:uppercase;font-size:11.5px;color:var(--red);font-weight:600;margin-bottom:2px}
+.rc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.rc .wcard h3{font-size:19px}
+.rc .wcard .tag{font-family:var(--head);font-size:11px;letter-spacing:.2em;color:var(--red);text-transform:uppercase;display:block;margin-bottom:8px}
+.rc .wcard ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:14px}
+.rc .wcard ul li{margin:4px 0}
+.pal{display:flex;height:34px;margin-top:22px;border:1px solid var(--line)}
+.pal i{flex:1}
+.palcap{font-size:12.5px;color:var(--muted);margin-top:8px}
+@media(max-width:860px){.rg{grid-template-columns:1fr 1fr}.rg figure,.rg figure.w{grid-column:span 1}.rg figure.w:first-child{grid-column:span 2}.rc{grid-template-columns:1fr}}
+@media(max-width:520px){.rg{grid-template-columns:1fr}.rg figure.w:first-child{grid-column:span 1}}
 footer{padding-block:clamp(52px,9vw,96px);background:linear-gradient(180deg,var(--bg),#12080a)}
 .contact{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,5vw,56px);align-items:end}
 @media(max-width:820px){.contact{grid-template-columns:1fr}}
@@ -146,7 +165,7 @@ footer{padding-block:clamp(52px,9vw,96px);background:linear-gradient(180deg,var(
   <div class="glow" id="glow"></div>
   <div class="wrap">
     <span class="badge">СЕРИАЛ • 1 СЕЗОН • КРИМИНАЛЬНАЯ ПСИХО-ДРАМА</span>
-    <h1 class="title">ИТПАЛА<small>Рабочее название</small></h1>
+    <h1 class="title">ИТБАЛА<small>Рабочее название</small></h1>
     <div class="logline rv">
       <p>Ради спасения умирающей матери отчисленный ветеринар выставляет <em>пса младшего брата</em> на подпольную арену, <em>но каждая победа отнимает у него семью</em>, ради которой он это затеял.</p>
     </div>
@@ -191,6 +210,26 @@ footer{padding-block:clamp(52px,9vw,96px);background:linear-gradient(180deg,var(
   </div>
 </section>
 
+<section id="refs">
+  <div class="wrap">
+    <div class="sh rv"><span class="kicker">Референсы</span><h2>Как это выглядит и как это снято</h2><p class="muted" style="margin:12px 0 0;max-width:64ch">Кадры из фильмов-ориентиров по свету, фактуре и работе с животными. Это настроение, а не кастинг и не локации.</p></div>
+    <div class="rg rv">
+      <figure class="w"><img src="img/ref-arena.jpg" alt="Подпольный бой собак, рваный крупный план" loading="lazy"><figcaption><b>«Сука, любовь»</b>Бой: крупно, из-за спин, руки хозяев в кадре, нет общего плана</figcaption></figure>
+      <figure class="w"><img src="img/ref-steppe-fight.jpg" alt="Схватка собак в пыльной степи на закате" loading="lazy"><figcaption><b>«Изгоняющий дьявола»</b>Схватка в пустоши: дальний план, пыль, тёплый контровой свет</figcaption></figure>
+      <figure><img src="img/ref-dusk.jpg" alt="Закатное небо над степными холмами" loading="lazy"><figcaption><b>«Искатель воды»</b>Степь на закате: тяжёлые тучи, медный свет — аул</figcaption></figure>
+      <figure><img src="img/ref-fighter.jpg" alt="Боец, крик, жёсткий контровой свет" loading="lazy"><figcaption><b>«ABC смерти»</b>Арена как портрет: крупный план, пот, световая вспышка</figcaption></figure>
+      <figure><img src="img/ref-dog.jpg" alt="Пёс на земле в траве" loading="lazy"><figcaption><b>«Святая гора»</b>Тело зверя на земле: зерно, живая фактура, без глянца</figcaption></figure>
+    </div>
+    <div class="pal rv" aria-hidden="true"><i style="background:#0A0B0E"></i><i style="background:#2B1B14"></i><i style="background:#6B3A22"></i><i style="background:#B8672B"></i><i style="background:#8C8F86"></i><i style="background:#D91E1E"></i></div>
+    <p class="palcap">Палитра: чёрный, выжженная степь, медь заката, холодный бетон, красный как цвет крови и ставок.</p>
+    <div class="rc rv">
+      <div class="wcard"><span class="tag">Монтаж и съёмка</span><h3>«Сука, любовь»</h3><p>Так же снимаем бои: рваный монтаж, ручная камера, крупные планы собак и людей у ямы. Драку «собирает» монтаж, поэтому съёмки безопасны для животных.</p><ul><li>Короткие планы по 1–2 секунды</li><li>Реакции зрителей вместо общего плана</li><li>Звук: хруст досок, крик, дыхание</li></ul></div>
+      <div class="wcard"><span class="tag">Сюжет</span><h3>«Во все тяжкие»</h3><p>Та же драматургия: умный человек ради семьи идёт на преступление, и с каждой победой всё глубже. Каждый шаг понятен, и от этого страшнее.</p><ul><li>Мораль героя ломается постепенно</li><li>Цена растёт от серии к серии</li><li>Антагонист вежливый, а не карикатурный</li></ul></div>
+      <div class="wcard"><span class="tag">Атмосфера и мир</span><h3>«Белый бог», «Озарк», «Гоморра»</h3><p>«Белый бог» построен на настоящих собаках в кадре. «Озарк» напоминает, что семья платит за деньги героя. «Гоморра» учит снимать криминал изнутри, в живой среде.</p><ul><li>Настоящие собаки в кадре, а не графика</li><li>Семейное давление важнее перестрелок</li><li>Реальные места и неподготовленный свет</li></ul></div>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <div class="contact">
@@ -201,11 +240,11 @@ footer{padding-block:clamp(52px,9vw,96px);background:linear-gradient(180deg,var(
           <div><span>Телефон</span><b>+7 777 130 3413</b></div>
           <div style="border:0"><span>Telegram</span><b><a href="https://t.me/Yerbolat_Alikhan" target="_blank" rel="noopener" style="color:var(--fg);text-decoration:none;border-bottom:1px solid var(--red)">@Yerbolat_Alikhan</a></b></div>
         </div>
-        <a class="pdf" id="pdf" href="Itpala_onepager.pdf" download="Itpala_onepager.pdf" target="_blank" aria-label="Скачать PDF-версию">⬇ Скачать PDF-версию</a>
+        <a class="pdf" id="pdf" href="Itbala_onepager.pdf" download="Itbala_onepager.pdf" target="_blank" aria-label="Скачать PDF-версию">⬇ Скачать PDF-версию</a>
         <p class="note" id="note"></p>
       </div>
     </div>
-    <div class="legal">«ИТПАЛА» · рабочее название · материалы для продюсеров и платформ</div>
+    <div class="legal">«ИТБАЛА» · рабочее название · материалы для продюсеров и платформ</div>
   </div>
 </footer>
 
@@ -258,12 +297,12 @@ const WHY=[
   '<b>Авторский дебют.</b> «Сука, любовь» (2000) — первый полнометражный фильм режиссёра Алехандро Гонсалеса Иньярриту по сценарию Гильермо Арриаги.',
   '<b>Окупилась с запасом.</b> Бюджет около $2–2,4 млн, мировые сборы около $21 млн: больше чем в восемь раз.',
   '<b>Мировой прокат.</b> Премьера в Канне в мае 2000 года, затем выход в Мексике и в прокате по всему миру.',
-  '<b>Что общего с «Итпалой».</b> Подпольные бои собак как часть мира и люди, у которых нет хороших выборов.']},
+  '<b>Что общего с «Итбалой».</b> Подпольные бои собак как часть мира и люди, у которых нет хороших выборов.']},
  {t:'Съёмки боёв',h:'Как снять бои, не навредив собакам',lead:'Опыт «Суки, любви» показывает: настоящая драка в кадре не нужна.',pts:[
   '<b>Собаки играли.</b> Животные в кадре по сути играли друг с другом, это не настоящая драка.',
   '<b>Кинологи рядом.</b> Дрессировщики ограничивали собакам пасти, чтобы те не могли навредить друг другу.',
   '<b>Драку создал монтаж.</b> Рваный, почти документальный монтаж, камера и звук дают ощущение жестокой схватки.',
-  '<b>Подходит и для «Итпалы».</b> Бои делает монтаж, а не вред животным: зритель видит драку, собаки остаются в безопасности.']},
+  '<b>Подходит и для «Итбалы».</b> Бои делает монтаж, а не вред животным: зритель видит драку, собаки остаются в безопасности.']},
  {t:'Интересно',h:'Почему за этим следишь',lead:'Герою сочувствуешь, даже когда он поступает неправильно.',pts:[
   '<b>Сочувствие к антигерою.</b> Каждый шаг Арлана понятен, и от этого страшнее.',
   '<b>Нет картонных злодеев.</b> У Тимура, Қоплана, Жанай и Миры своя боль и своя логика.',
